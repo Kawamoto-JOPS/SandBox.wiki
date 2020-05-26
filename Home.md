@@ -1,4 +1,5 @@
-Welcome to the Test wiki!
+ようこそ Test のWikiへ！
+テストで作成しています。
 
 [[Page1]]\
 [[Page2]]\
